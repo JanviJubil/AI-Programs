@@ -1,5 +1,3 @@
-!pip install pandas
-
 # let us import the Pandas Library
 import pandas as pd
 
